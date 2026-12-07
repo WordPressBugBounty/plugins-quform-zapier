@@ -22,7 +22,6 @@ class Quform_Zapier_Dispatcher
         if (is_admin() || defined('QUFORM_TESTING')) {
             // Menus and pages
             add_action('quform_admin_menu', array($container['zapierAdminPageController'], 'createMenus'));
-            add_action('quform_admin_menu_icon_color', array($container['zapierAdminPageController'], 'getMenuIconColor'));
             add_action('current_screen', array($container['zapierAdminPageController'], 'process'));
             add_filter('admin_title', array($container['zapierAdminPageController'], 'setAdminTitle'));
             add_filter('admin_body_class', array($container['zapierAdminPageController'], 'addBodyClass'));

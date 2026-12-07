@@ -4,7 +4,7 @@
  * Plugin Name: Quform Zapier
  * Plugin URI: https://www.quform.com/addons/zapier
  * Description: Easily integrate Zapier with Quform forms.
- * Version: 1.1.1
+ * Version: 1.1.2
  * Author: ThemeCatcher
  * Author URI: https://www.themecatcher.net
  * Text Domain: quform-zapier
@@ -15,7 +15,7 @@ if ( ! defined('ABSPATH')) {
     exit;
 }
 
-define('QUFORM_ZAPIER_VERSION', '1.1.1');
+define('QUFORM_ZAPIER_VERSION', '1.1.2');
 define('QUFORM_ZAPIER_PATH', dirname(__FILE__));
 define('QUFORM_ZAPIER_NAME', basename(QUFORM_ZAPIER_PATH));
 define('QUFORM_ZAPIER_BASENAME', QUFORM_ZAPIER_NAME . '/' . basename(__FILE__));
