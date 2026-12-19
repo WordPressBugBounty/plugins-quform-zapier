@@ -4,8 +4,8 @@ Donate link: https://www.themecatcher.net/#buy-us-a-coffee
 Tags: zapier, form builder, forms, quform
 Requires at least: 4.6
 Tested up to: 7.2
-Stable tag: 1.1.2
-Requires PHP: 5.2.4
+Stable tag: 1.1.3
+Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -44,6 +44,10 @@ Upload the Quform Zapier plugin to your site. Activate it, then configure the Za
 For full instructions please see our [Zapier integration guide](https://support.themecatcher.net/quform-wordpress-v2/guides/integration/zapier).
 
 == Changelog ==
+
+= 1.1.3 =
+* Fixed deprecated warnings on PHP 8.5
+* Requires PHP 7.4 or later
 
 = 1.1.2 =
 * Compatibility with WordPress 7.2

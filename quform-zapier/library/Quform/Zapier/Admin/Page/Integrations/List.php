@@ -455,7 +455,7 @@ class Quform_Zapier_Admin_Page_Integrations_List extends Quform_Zapier_Admin_Pag
      * @param   array       $extra        Extra HTML to add to the nav, the array key is the hook position
      * @return  string
      */
-    public function getNavHtml(array $currentForm = null, array $extra = array())
+    public function getNavHtml(?array $currentForm = null, array $extra = array())
     {
         $extra[40] = sprintf('<div class="qfb-nav-item qfb-nav-page-info"><i class="qfb-nav-page-icon qfb-nav-zapier-icon"></i><span class="qfb-nav-page-title">%s</span></div>', esc_html__('Zapier Integrations', 'quform-zapier'));
 
